@@ -1,4 +1,4 @@
-#website #fix #folder #quartz #live #domain #hosting #tech
+#website 
 
 ## Earlier setup, issue and resolution
 So earlier few days ago I had setup this site and deployed through github pages. Website was live through pages but it had this issue of the blogs present in folders not showing in site. Thanks to Sarang for assisting me with fixing this error. It was due to incorrect baseurl set in quartz config file. 
